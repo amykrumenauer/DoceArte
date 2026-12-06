@@ -41,7 +41,6 @@ img {
     max-width: 100%;
 }
 
-
 /* ==================================================
    VARIÁVEIS
 ================================================== */
@@ -174,29 +173,18 @@ header {
 
 .menu-toggle {
     display: none;
-
     position: relative;
-
     width: 45px;
     height: 45px;
-
     border: 1px solid rgba(255, 255, 255, .35);
-
     background: transparent;
-
     color: white;
-
     font-size: 22px;
-
     cursor: pointer;
-
     border-radius: 50%;
-
     z-index: 1100;
-
     align-items: center;
     justify-content: center;
-
     transition: .3s ease;
 }
 
@@ -205,74 +193,49 @@ header {
     border-color: var(--dourado);
 }
 
-
 /* ==================================================
    ELEMENTOS GERAIS
 ================================================== */
 
 .eyebrow {
     display: block;
-
     color: var(--dourado);
-
     text-transform: uppercase;
-
     letter-spacing: 3px;
-
     font-size: 10px;
-
     font-weight: 500;
-
     margin-bottom: 20px;
 }
 
 .section-number {
     position: absolute;
-
     top: 70px;
     left: 6%;
-
     color: var(--dourado);
-
-    font-family: 'Playfair Display', serif;
-
+    font-family: 'Italiana', serif;
     font-size: 14px;
-
     letter-spacing: 2px;
 }
 
 .btn {
     display: inline-flex;
-
     align-items: center;
     justify-content: center;
-
     padding: 16px 31px;
-
     background: var(--dourado);
-
     color: white;
-
     font-size: 12px;
-
     font-weight: 500;
-
     letter-spacing: 1px;
-
     text-transform: uppercase;
-
     border-radius: 50px;
-
     transition: .35s ease;
-
     box-shadow: 0 10px 25px rgba(200, 161, 77, .18);
 }
 
 .btn:hover {
     background: var(--verde);
-
     transform: translateY(-4px);
-
     box-shadow: 0 15px 30px rgba(200, 161, 77, .25);
 }
 
@@ -283,19 +246,12 @@ header {
 
 .hero {
     min-height: 100vh;
-
     position: relative;
-
     overflow: hidden;
-
     display: grid;
-
     grid-template-columns: 1fr 1fr;
-
     align-items: center;
-
     gap: 60px;
-
     padding: 125px 10% 80px;
 }
 
@@ -304,30 +260,21 @@ header {
 
 .hero-decoration {
     position: absolute;
-
     width: 520px;
     height: 520px;
-
     border: 1px solid rgba(200, 161, 77, .18);
-
     border-radius: 50%;
-
     right: -170px;
     top: 100px;
 }
 
 .hero-decoration::before {
     content: '';
-
     position: absolute;
-
     width: 350px;
     height: 350px;
-
     border: 1px solid rgba(200, 161, 77, .12);
-
     border-radius: 50%;
-
     top: 85px;
     left: 85px;
 }
@@ -337,91 +284,60 @@ header {
 
 .hero-content {
     position: relative;
-
     z-index: 2;
-
     max-width: 610px;
-
     animation: heroText .9s ease forwards;
 }
 
 .hero h1 {
     color: white;
-
-    font-family: 'DM Serif Display', serif;
-
+    font-family: 'Italiana', serif;
     font-size: clamp(65px, 8vw, 105px);
-
     line-height: .9;
-
     font-weight: 400;
-
     letter-spacing: -3px;
-
     margin-bottom: 20px;
 }
 
 .hero h1 span {
     display: block;
-
     color: var(--dourado);
-
     font-style: italic;
 }
 
 .artist-name {
     display: flex;
-
     align-items: center;
-
     gap: 10px;
-
     margin-bottom: 28px;
-
     color: rgba(255, 255, 255, .7);
-
     font-size: 13px;
-
     letter-spacing: 2px;
-
     text-transform: uppercase;
 }
 
 .artist-name strong {
     color: white;
-
-    font-family: 'Playfair Display', serif;
-
+    font-family: 'Italiana', serif;
     font-size: 21px;
-
     font-weight: 400;
-
     text-transform: none;
-
     letter-spacing: 1px;
-
     min-width: 110px;
 }
 
 .artist-name strong::after {
     content: '|';
-
     color: var(--dourado);
-
     animation: blink .8s infinite;
-
     margin-left: 3px;
 }
 
 .hero-content > p {
     max-width: 530px;
-
     color: rgba(255, 255, 255, .75);
-
     font-size: 15px;
-
     line-height: 1.9;
-
     margin-bottom: 36px;
 }
 
@@ -430,110 +346,72 @@ header {
 
 .hero-image {
     position: relative;
-
     width: 100%;
-
     max-width: 470px;
-
     justify-self: center;
-
     z-index: 2;
-
     animation: heroImage 1s ease forwards;
 }
 
 .hero-photo-frame {
     position: relative;
-
     width: 100%;
-
     aspect-ratio: 4 / 5;
-
     max-height: 590px;
-
     overflow: hidden;
-
     border-radius: 230px 230px 25px 25px;
-
     border: 1px solid rgba(200, 161, 77, .6);
-
     padding: 10px;
-
     background: rgba(255, 255, 255, .04);
-
     box-shadow: 0 30px 70px rgba(0, 0, 0, .25);
 }
 
 .hero-photo-frame img {
     width: 100%;
     height: 100%;
-
     object-fit: cover;
-
     object-position: center;
-
     border-radius: 215px 215px 18px 18px;
 }
 
 .hero-photo-decoration {
     position: absolute;
-
     width: 120px;
     height: 120px;
-
     border: 1px solid var(--dourado);
-
     border-radius: 50%;
-
     right: -45px;
     bottom: 30px;
-
     opacity: .5;
 }
 
 .hero-caption {
     position: absolute;
-
     bottom: -32px;
     left: 15px;
-
     color: rgba(255, 255, 255, .55);
-
     font-size: 9px;
-
     letter-spacing: 2px;
-
     text-transform: uppercase;
 }
 
 .hero-scroll {
     position: absolute;
-
     bottom: 28px;
     left: 50%;
-
     transform: translateX(-50%);
-
     color: rgba(255, 255, 255, .45);
-
     font-size: 9px;
-
     text-transform: uppercase;
-
     letter-spacing: 2px;
-
     display: flex;
-
     align-items: center;
-
     gap: 10px;
 }
 
 .hero-scroll span {
     color: var(--dourado);
-
     font-size: 17px;
-
     animation: scrollDown 1.5s infinite;
 }
 
@@ -544,59 +422,41 @@ header {
 
 .sobre {
     position: relative;
-
     background: var(--creme);
-
     padding: 140px 10% 120px;
-
     overflow: hidden;
 }
 
 .sobre::before {
     content: '';
-
     position: absolute;
-
     width: 400px;
     height: 400px;
-
     border-radius: 50%;
-
     border: 1px solid rgba(29, 58, 47, .08);
-
     left: -200px;
     bottom: -180px;
 }
 
 .sobre-container {
     max-width: 1180px;
-
     margin: auto;
-
     display: grid;
-
     grid-template-columns: .85fr 1.15fr;
-
     gap: 100px;
 }
 
 .sobre-heading h2 {
     color: var(--verde);
-
     font-family: 'DM Serif Display', serif;
-
     font-size: clamp(45px, 5vw, 70px);
-
     line-height: 1.02;
-
     font-weight: 400;
-
     letter-spacing: -2px;
 }
 
 .sobre-heading h2 em {
     color: var(--dourado);
-
     font-style: italic;
 }
 
@@ -606,39 +466,26 @@ header {
 
 .sobre-text p {
     color: #65655F;
-
     font-size: 14px;
-
     line-height: 2;
-
     margin-bottom: 20px;
 }
 
 .sobre-text .sobre-intro {
     color: var(--verde);
-
     font-family: 'Playfair Display', serif;
-
     font-size: 22px;
-
     line-height: 1.5;
-
     margin-bottom: 30px;
 }
 
 .quote {
     border-left: 2px solid var(--dourado);
-
     padding-left: 25px;
-
     color: var(--verde) !important;
-
     font-family: 'Playfair Display', serif;
-
     font-size: 18px !important;
-
     font-style: italic;
-
     margin-top: 35px;
 }
 
@@ -649,36 +496,23 @@ header {
 
 .assinatura {
     margin-top: 20px;
-
     display: flex;
-
     flex-direction: column;
-
     align-items: center;
-
     width: fit-content;
-
     color: var(--verde);
-
-    font-family: 'Playfair Display', serif;
-
+    font-family: 'Italiana', serif;
     font-style: italic;
-
-    font-size: 70px;
-
+    font-size: 50px;
     line-height: 1.2;
 }
 
 .onca-assinatura {
     width: 250px;
     height: 250px;
-
     object-fit: contain;
-
     margin-top: 14px;
-
     opacity: .85;
-
     transition:
         transform .4s ease,
         opacity .4s ease;
@@ -699,110 +533,77 @@ header {
 
 .sobre-continuacao {
     max-width: 1180px;
-
     margin: 120px auto 0;
-
     padding-top: 80px;
-
     border-top: 1px solid rgba(29, 58, 47, .12);
-
     display: grid;
-
     grid-template-columns: 1fr 1fr;
-
     gap: 100px;
-
     align-items: center;
 }
 
 .continuacao-text h3 {
     font-family: 'DM Serif Display', serif;
-
     color: var(--verde);
-
     font-size: 45px;
-
     font-weight: 400;
-
     margin-bottom: 25px;
 }
 
 .continuacao-text p {
     color: #65655F;
-
     font-size: 14px;
-
     line-height: 2;
-
     margin-bottom: 20px;
 }
 
 .paixao {
     min-height: 330px;
-
     background: var(--verde);
-
     color: white;
-
     padding: 55px;
-
     display: flex;
-
     flex-direction: column;
-
     justify-content: center;
-
     position: relative;
-
     overflow: hidden;
 }
 
 .paixao::after {
-    content: '✦';
-
+    content: '';
     position: absolute;
-
+    width: 130px;
+    height: 130px;
     right: 30px;
     top: 15px;
-
-    font-size: 90px;
-
-    color: var(--dourado);
-
-    opacity: .12;
+    background-image: url('img/estrela-doce-arte.png');
+    background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+    opacity: .20;
+    pointer-events: none;
 }
 
 .paixao span {
     color: var(--dourado);
-
     font-size: 11px;
-
     letter-spacing: 2px;
-
     text-transform: uppercase;
-
     margin-bottom: 18px;
 }
 
 .paixao strong {
     font-family: 'DM Serif Display', serif;
-
     font-size: 42px;
-
     line-height: 1.05;
-
     font-weight: 400;
 }
 
 .paixao em {
     color: var(--dourado);
-
     font-family: 'Playfair Display', serif;
-
     font-size: 20px;
-
     line-height: 1.6;
-
     margin-top: 20px;
 }
 
@@ -813,42 +614,33 @@ header {
 
 .manifesto {
     min-height: 65vh;
-
     background: var(--verde);
-
     display: flex;
-
     justify-content: center;
-
     align-items: center;
-
     text-align: center;
-
     padding: 100px 10%;
-
     position: relative;
-
     overflow: hidden;
 }
 
 .manifesto::before {
-    content: '✦';
-
+    content: '';
     position: absolute;
-
-    font-size: 400px;
-
-    color: rgba(200, 161, 77, .04);
-
+    width: 440px;
+    height: 440px;
     right: -80px;
-    bottom: -160px;
+    background-image: url('img/estrela-doce-arte.png');
+    background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+    opacity: .12;
+    pointer-events: none;
 }
 
 .manifesto-content {
     max-width: 800px;
-
     position: relative;
-
     z-index: 2;
 }
 
@@ -1177,11 +969,24 @@ header {
 }
 
 .arte-symbol {
-    color: var(--dourado);
-
-    font-size: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 
     margin: 35px 0;
+}
+
+.arte-symbol img {
+    width: 110px;
+    height: 110px;
+
+    object-fit: contain;
+
+    transition: transform .4s ease;
+}
+
+.arte-symbol img:hover {
+    transform: rotate(8deg) scale(1.08);
 }
 
 .arte p {
@@ -1276,49 +1081,35 @@ header {
 
 .encomendas {
     position: relative;
-
     background: #EEEAE1;
-
     padding: 140px 10%;
-
     overflow: hidden;
 }
 
 .encomendas-content {
     max-width: 1050px;
-
     margin: auto;
-
     text-align: center;
 }
 
 .encomendas h2 {
     color: var(--verde);
-
     font-family: 'DM Serif Display', serif;
-
     font-weight: 400;
-
     font-size: clamp(50px, 6vw, 78px);
-
     line-height: .98;
 }
 
 .encomendas h2 em {
     color: var(--dourado);
-
-    font-style: italic;
+    font-family: 'Italiana', serif;
 }
 
 .encomendas-content > p {
     max-width: 600px;
-
     margin: 30px auto 50px;
-
     color: var(--cinza);
-
     font-size: 14px;
-
     line-height: 1.9;
 }
 
@@ -1329,78 +1120,52 @@ header {
 
 .contact-options {
     display: grid;
-
     grid-template-columns: repeat(3, 1fr);
-
     gap: 18px;
-
     text-align: left;
 }
 
 .contact-card {
     background: white;
-
     padding: 28px;
-
     display: flex;
-
     align-items: center;
-
     gap: 18px;
-
     border: 1px solid rgba(29, 58, 47, .08);
-
     transition: .35s ease;
 }
 
 .contact-card:hover {
     transform: translateY(-7px);
-
     box-shadow: var(--sombra);
-
     border-color: var(--dourado);
 }
 
 .contact-icon {
     width: 48px;
     height: 48px;
-
     flex-shrink: 0;
-
     border-radius: 50%;
-
     display: flex;
-
     align-items: center;
-
     justify-content: center;
-
     background: var(--verde);
-
     color: var(--dourado);
-
     font-size: 22px;
 }
 
 .contact-card strong {
     display: block;
-
     color: var(--verde);
-
     font-family: 'Playfair Display', serif;
-
     font-size: 17px;
-
     margin-bottom: 5px;
 }
 
 .contact-card span {
     color: var(--cinza-claro);
-
     font-size: 10px;
-
     text-transform: uppercase;
-
     letter-spacing: 1px;
 }
 
@@ -1411,19 +1176,14 @@ header {
 
 .order-info {
     margin-top: 70px;
-
     display: grid;
-
     grid-template-columns: repeat(2, 1fr);
-
     border-top: 1px solid rgba(29, 58, 47, .12);
 }
 
 .info-item {
     padding: 30px;
-
     text-align: left;
-
     border-bottom: 1px solid rgba(29, 58, 47, .12);
 }
 
@@ -1543,7 +1303,7 @@ footer {
 .footer-logo {
     color: var(--dourado);
 
-    font-family: 'DM Serif Display', serif;
+    font-family: 'Italiana', serif;
 
     font-size: 38px;
 }
