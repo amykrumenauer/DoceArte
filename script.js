@@ -12,7 +12,7 @@ const typingElement = document.getElementById('typing');
 
 if (typingElement) {
 
-    const text = 'Julia Berta';
+    const text = 'Julia R. Berta';
 
     let index = 0;
 
