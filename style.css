@@ -646,33 +646,23 @@ header {
 
 .manifesto h2 {
     color: white;
-
     font-family: 'DM Serif Display', serif;
-
     font-weight: 400;
-
     font-size: clamp(48px, 7vw, 85px);
-
     line-height: .98;
-
     letter-spacing: -2px;
 }
 
 .manifesto h2 em {
     color: var(--dourado);
-
     font-style: italic;
 }
 
 .manifesto p {
     color: rgba(255, 255, 255, .65);
-
     max-width: 580px;
-
     margin: 30px auto 0;
-
     line-height: 1.9;
-
     font-size: 14px;
 }
 
@@ -689,7 +679,6 @@ header {
 
     object-fit: contain;
 
-    right: 5%;
     bottom: -35px;
 
     opacity: .13;

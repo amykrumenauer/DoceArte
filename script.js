@@ -3,72 +3,50 @@
    Julia Berta
 ================================================== */
 
-
 /* ==================================================
    EFEITO DE DIGITAÇÃO — JULIA BERTA
 ================================================== */
 
 const typingElement = document.getElementById('typing');
-
 if (typingElement) {
-
     const text = 'Julia R. Berta';
-
     let index = 0;
-
     function typeWriter() {
-
         if (index < text.length) {
-
             typingElement.textContent += text.charAt(index);
-
             index++;
-
             setTimeout(typeWriter, 120);
-
         }
-
     }
-
     typeWriter();
-
 }
 
 
 /* ==================================================
    MENU MOBILE
 ================================================== */
-
 const menuToggle = document.querySelector('.menu-toggle');
 const navLinks = document.querySelector('.nav-links');
-
 if (menuToggle && navLinks) {
-
     menuToggle.addEventListener('click', () => {
-
         const isOpen = navLinks.classList.toggle('active');
-
         menuToggle.setAttribute(
             'aria-expanded',
             String(isOpen)
         );
-
         menuToggle.setAttribute(
             'aria-label',
             isOpen ? 'Fechar menu' : 'Abrir menu'
         );
-
         document.body.classList.toggle(
             'menu-open',
             isOpen
         );
-
         /*
             Troca o ícone do botão:
             ☰ = fechado
             ×  = aberto
         */
-
         menuToggle.textContent = isOpen
             ? '×'
             : '☰';
@@ -80,13 +58,9 @@ if (menuToggle && navLinks) {
         Fecha o menu quando
         clicar em algum link
     */
-
     navLinks.querySelectorAll('a').forEach(link => {
-
         link.addEventListener('click', () => {
-
             navLinks.classList.remove('active');
-
             menuToggle.setAttribute(
                 'aria-expanded',
                 'false'
