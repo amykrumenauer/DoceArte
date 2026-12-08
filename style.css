@@ -513,16 +513,14 @@ header {
     object-fit: contain;
     margin-top: 14px;
     opacity: .85;
+    transform: translateX(60px);
     transition:
         transform .4s ease,
         opacity .4s ease;
 }
 
 .assinatura:hover .onca-assinatura {
-    transform:
-        translateY(-3px)
-        rotate(-4deg);
-
+    transform: translate(60px, -3px) rotate(0deg);
     opacity: 1;
 }
 
@@ -673,33 +671,22 @@ header {
 
 .onca-manifesto {
     position: absolute;
-
     width: 340px;
     height: 340px;
-
     object-fit: contain;
-
     bottom: -35px;
-
     opacity: .13;
-
     z-index: 1;
-
-    transform: rotate(-8deg);
-
+    transform: rotate(0deg);
     transition:
         transform .6s ease,
         opacity .6s ease;
-
     mix-blend-mode: screen;
 }
 
 .manifesto:hover .onca-manifesto {
     opacity: .22;
-
-    transform:
-        rotate(-3deg)
-        scale(1.04);
+    transform: rotate(0deg) scale(1.04);
 }
 
 
