@@ -1,10 +1,10 @@
-# 🐆 Doce Arte | Julia R. Berta
+# 🐆 Doce Arte | Julia Roberta
 
-> Site institucional da Doce Arte, confeitaria autoral de Julia R. Berta.
+> Site institucional da Doce Arte, confeitaria autoral de Julia Roberta.
 
 ## ✦ Sobre o projeto
 
-A **Doce Arte** é uma confeitaria autoral criada por **Julia R. Berta**, onde criatividade, confeitaria e arte se encontram.
+A **Doce Arte** é uma confeitaria autoral criada por **Julia Roberta**, onde criatividade, confeitaria e arte se encontram.
 
 O projeto foi desenvolvido para apresentar a história da marca, suas criações, cardápio e facilitar o contato para encomendas.
 
@@ -29,7 +29,7 @@ O site busca transmitir essa história através de uma estética elegante, artes
 ## 🖥️ Seções
 
 ### 🏠 Início
-Apresentação da Doce Arte e de Julia Berta, com destaque para a identidade da marca e uma de suas criações.
+Apresentação da Doce Arte e de Julia Roberta, com destaque para a identidade da marca e uma de suas criações.
 
 ### 👩‍🍳 Sobre mim
 História de Julia, sua relação com a arte, tatuagem, cozinha e formação em confeitaria.
@@ -115,13 +115,13 @@ O layout, menu, imagens e carrossel são adaptados para diferentes tamanhos de t
 
 ## Licença
 
-Este projeto foi desenvolvido pela AMAPE Tecnologia para uso da Doce Arte | Julia R. Berta.
+Este projeto foi desenvolvido pela AMAPE Tecnologia para uso da Doce Arte | Julia Roberta.
 
 Fotografias, textos, logotipo e demais elementos da identidade visual pertencem aos seus respectivos proprietários e não devem ser reutilizados sem autorização.
 
 ## 🐆 Doce Arte
 
-Doce Arte · Julia R. Berta
+Doce Arte · Julia Roberta
 
 criar sem caber em uma caixa.
 

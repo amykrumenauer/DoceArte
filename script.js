@@ -9,7 +9,7 @@
 
 const typingElement = document.getElementById('typing');
 if (typingElement) {
-    const text = 'Julia R. Berta';
+    const text = 'Julia Roberta';
     let index = 0;
     function typeWriter() {
         if (index < text.length) {
