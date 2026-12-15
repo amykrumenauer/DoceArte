@@ -6,7 +6,7 @@
 
 A **Doce Arte** é uma confeitaria autoral criada por **Julia Roberta**, onde criatividade, confeitaria e arte se encontram.
 
-O projeto foi desenvolvido para apresentar a história da marca, suas criações, cardápio e facilitar o contato para encomendas.
+O projeto foi desenvolvido para apresentar a identidade da marca, compartilhar a trajetória de Julia na confeitaria, destacar suas criações e facilitar o contato com clientes interessados em realizar encomendas.
 
 A identidade visual utiliza **verde profundo, dourado e creme**, tendo a **onça-pintada** como elemento marcante da marca.
 
@@ -14,41 +14,45 @@ A identidade visual utiliza **verde profundo, dourado e creme**, tendo a **onça
 
 ## 🎨 Conceito
 
-A Doce Arte nasceu da busca de Julia por uma forma de criar que não precisasse caber em uma caixa.
+A Doce Arte nasceu da vontade de criar de forma autêntica, sem precisar caber em padrões ou limitações comerciais.
 
-Após sua experiência com tatuagem, onde muitas vezes sentia a pressão de criar pensando no que poderia ser comercializado, Julia encontrou na confeitaria uma nova forma de expressão.
+AA confeitaria se tornou uma nova forma de expressão artística para Julia, permitindo unir criatividade, técnica e sensibilidade em cada preparo.
 
-A experiência com a cozinha, a formação em confeitaria pelo **SENAC** e sua paixão pela criação deram origem à Doce Arte.
+Mais do que produzir doces, a proposta é respeitar processos, experimentar possibilidades e transformar ideias em criações únicas.
 
-> **"acendeu uma coisa no meu peito que eu não sentia na tatuagem: paixão."**
+A essência da marca está representada no conceito:
 
-O site busca transmitir essa história através de uma estética elegante, artesanal e autoral.
+> **"criar sem caber em uma caixa."**
+
+O site busca transmitir essa identidade por meio de uma estética elegante, artesanal e autoral, valorizando a história, o cuidado e a personalidade por trás de cada criação.
 
 ---
 
 ## 🖥️ Seções
 
-### 🏠 Início
-Apresentação da Doce Arte e de Julia Roberta, com destaque para a identidade da marca e uma de suas criações.
+### Início
+Apresentação da Doce Arte e de Julia Roberta, com destaque para a identidade da marca, sua proposta autoral e uma fotografia de suas criações.
 
-### 👩‍🍳 Sobre mim
-História de Julia, sua relação com a arte, tatuagem, cozinha e formação em confeitaria.
+### Sobre mim
+Apresenta a trajetória de Julia na confeitaria, sua relação com a criatividade, o processo artístico e o significado da Doce Arte em sua vida.
 
 ### ✦ Manifesto
-Apresenta o conceito:
+Apresenta a essência e o posicionamento da marca através do conceito:
 
 > **criar sem caber em uma caixa.**
 
-### 🍰 Minhas criações
-Galeria com **21 fotografias** dos doces produzidos pela Doce Arte, apresentada em formato de carrossel.
+Uma expressão da liberdade criativa e da autenticidade presentes em cada criação.
 
-### 🎨 A arte
-Seção sobre o processo criativo e os valores da confeitaria:
+### Minhas criações
+Galeria com **30 fotografias** dos doces produzidos pela Doce Arte, organizada em formato de carrossel interativo.
+
+### A arte
+Seção dedicada à filosofia criativa da confeitaria, destacando os valores que representam o trabalho de Julia:
 
 **delicadeza, cuidado e manha.**
 
-### 📖 Cardápio
-Apresentação dos produtos disponíveis, sabores e opções da confeitaria.
+### Cardápio
+Apresentação do cardápio digital, com acesso às opções e aos produtos disponíveis por meio de um link externo.
 
 ### 💌 Encomendas
 Área destinada ao contato e solicitação de pedidos através de:
@@ -57,7 +61,7 @@ Apresentação dos produtos disponíveis, sabores e opções da confeitaria.
 - Instagram
 - Formulário de encomendas
 
-Também apresenta orientações sobre pagamento, entrega e retirada.
+Também apresenta orientações sobre confirmação de pedidos, formas de pagamento, entrega, retirada e autorização para divulgação das criações nas redes sociais.
 
 ---
 
